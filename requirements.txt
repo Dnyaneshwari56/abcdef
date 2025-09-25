@@ -1,0 +1,16 @@
+streamlit
+selenium
+webdriver-manager
+beautifulsoup4
+lxml
+requests
+sentence-transformers
+transformers
+torch
+qdrant-client
+langdetect
+groq
+python-dotenv
+pydantic
+numpy
+tqdm

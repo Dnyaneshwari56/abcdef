@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.build/
+.dist/
+*.log
+
+# Environments
+.venv/
+.env
+.env.*
+
+# Data
+data/raw/
+data/processed/
+qdrant_storage/
+
+# Streamlit
+.streamlit/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
