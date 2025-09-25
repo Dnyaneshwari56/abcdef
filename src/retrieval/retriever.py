@@ -50,7 +50,7 @@ class RetrieverQA:
         hits = self.store.query(qvec, top_k=top_k)
         messages = self._build_prompt(query, lang, hits)
         completion = self.llm.chat.completions.create(
-            model="llama-3.1-70b-versatile",
+            model="llama-3.3-70b-versatile",
             messages=messages,
             temperature=temperature,
         )
